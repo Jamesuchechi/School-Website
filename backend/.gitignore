@@ -1,0 +1,3 @@
+# Ignore any venv or .venv folder anywhere in the project
+**/venv/
+**/.venv/
